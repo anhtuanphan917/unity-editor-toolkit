@@ -1,0 +1,19 @@
+{
+  "name": "com.anhtuanphan.editor-toolkit",
+  "version": "1.0.0",
+  "displayName": "Editor Toolkit",
+  "description": "Production tools for the Unity Editor: find missing scripts and broken references, report unused assets, and batch rename assets or GameObjects with a live preview.",
+  "unity": "2021.3",
+  "author": {
+    "name": "Phan Anh Tuấn",
+    "url": "https://github.com/anhtuanphan917"
+  },
+  "license": "MIT",
+  "keywords": [
+    "editor",
+    "tools",
+    "missing references",
+    "unused assets",
+    "rename"
+  ]
+}
